@@ -1,0 +1,1 @@
+[Home](https://github.com/egordorichev/LastTry/wiki) / [Modding](https://github.com/egordorichev/LastTry/wiki/Modding) / [Contributing](https://github.com/egordorichev/LastTry/wiki/Contributing)
