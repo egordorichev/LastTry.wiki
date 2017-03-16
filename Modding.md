@@ -4,6 +4,13 @@ Modding in Last Try is pretty simple. Every mod is just a set of java classes, p
 
 TODO
 
+### Creating your mod
+
+Once the environment is set up you are ready to create your mod class. Create a class that extends `org.egordorichev.lasttry.mod.Mod` and implement the methods:
+
+
+###
+
 ### Modding API
 
 ```java
