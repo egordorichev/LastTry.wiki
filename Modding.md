@@ -2,7 +2,18 @@ Modding in Last Try is pretty simple. Every mod is just a set of java classes, p
 
 ### Setting up the environment
 
-TODO
+Download and compile Last Try:
+
+```bash
+git clone https://github.com/egordorichev/LastTry.git
+cd LastTry
+Compile project
+
+mvn package
+cp ./targets/lasttry-1.0-SNAPSHOT.jar ./
+```
+
+TODO: generate maven file
 
 ### Creating your mod
 
