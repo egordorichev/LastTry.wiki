@@ -40,3 +40,7 @@ public static void addKeyBinding(int key, Callable callable);
 ```
 
 TODO: description
+
+### Loading mods
+
+To use a mod that you have written you need to export your mod to a jar file. More than one mod class can be put into a single jar file. Place the jar file inside the mods folder *(If you do not have a mods folder, you can make it yourself)*. Running the game will check files in this directory and load them dynamically.
