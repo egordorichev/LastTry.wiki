@@ -8,8 +8,10 @@ TODO
 
 Once the environment is set up you are ready to create your mod class. Create a class that extends `org.egordorichev.lasttry.mod.Mod` and implement the methods:
 
+* `public void onLoad()`
+* `public void onUnload()`
 
-###
+From the `onLoad()` method you can use the Mod API to add keybinds and access game data.
 
 ### Modding API
 
