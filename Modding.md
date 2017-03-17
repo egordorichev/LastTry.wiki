@@ -30,27 +30,37 @@ From the `onLoad()` method you can use the Mod API to add keybinds and access ga
 public static Player getPlayer();
 ```
 
+Returns reference to client's player. 
+
 ```java
 public static World getWorld();
 ```
 
+Returns reference to client's world. 
+
 ```java
 public static Enemy createEnemy(int id);
 ```
+
+Returns new enemy, created with id, or **null** if it is not found.
 	
 ```java
 public static Enemy spawnEnemy(int id, int x, int y);
 ```
 
+Spawns a new enemy with given id in the world at given position. Returns reference to it.
+
 ```java
 public static void defineEnemy(int id, Class<? extends Enemy> enemyClass);
 ```
+
+Defines enemy with given id. After calling this method, you can create and spawn your enemies like all other.
 
 ```java
 public static void addKeyBinding(int key, Callable callable);
 ```
 
-TODO: description
+Adds key listener, that calls given callable, when key with given id is pressed. As id use Slick2d `Input` defined keys.
 
 ### Loading mods
 
